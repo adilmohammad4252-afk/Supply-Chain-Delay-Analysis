@@ -1,0 +1,11 @@
+Order Region,order_items,average_delay_days,late_percentage
+Central Africa,1677,0.64,60.7
+Western Europe,27109,0.6,58.52
+South Asia,7731,0.6,58.5
+South of  USA ,4045,0.58,58.1
+Southeast Asia,9539,0.56,57.98
+East of USA,6915,0.58,57.98
+West Asia,6009,0.57,57.5
+Eastern Europe,3920,0.58,57.45
+East Africa,1852,0.57,57.45
+Central America,28341,0.56,57.25
